@@ -101,5 +101,4 @@ Dự án này được phân phối dưới giấy phép MIT. Xem file `LICENSE`
 ## Liên hệ
 Nếu bạn có câu hỏi hoặc cần hỗ trợ, vui lòng tạo issue trên GitHub hoặc liên hệ với nhóm phát triển.
 
----
-*Được phát triển bởi Nhóm 16 - Nguyễn Hoàng Nhật Huy, Lý và Tú*
+
