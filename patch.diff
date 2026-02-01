@@ -1,0 +1,346 @@
+--- a/app/dashboard/admin/users/page.tsx
++++ b/app/dashboard/admin/users/page.tsx
+@@ -1,100 +1,160 @@
+-"use client"
+-
+-import { useEffect, useState } from "react"
+-import {
+-  Card,
+-  CardHeader,
+-  CardTitle,
+-  CardContent,
+-  CardDescription,
+-  CardFooter,
+-} from "@/components/ui/card"
+-import { Button } from "@/components/ui/button"
+-import {
+-  Table,
+-  TableBody,
+-  TableCell,
+-  TableHead,
+-  TableHeader,
+-  TableRow,
+-} from "@/components/ui/table"
+-import { Badge } from "@/components/ui/badge"
+-import { Loader2, Trash2, Edit, UserPlus, Search, ChevronLeft, ChevronRight } from "lucide-react"
+-import type { NguoiDung } from "@/lib/types"
+-
+-import {
+-  Dialog,
+-  DialogContent,
+-  DialogHeader,
+-  DialogTitle,
+-  DialogFooter,
+-  DialogTrigger,
+-} from "@/components/ui/dialog"
+-
+-import {
+-  AlertDialog,
+-  AlertDialogAction,
+-  AlertDialogCancel,
+-  AlertDialogContent,
+-  AlertDialogDescription,
+-  AlertDialogFooter,
+-  AlertDialogHeader,
+-  AlertDialogTitle,
+-  AlertDialogTrigger,
+-} from "@/components/ui/alert-dialog"
+-
+-import { Input } from "@/components/ui/input"
+-import { Label } from "@/components/ui/label"
+-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+-
+-// Component Avatar đơn giản để hiển thị chữ cái đầu của tên
+-const Avatar = ({ name }: { name: string }) => (
+-  <div className="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center font-semibold text-gray-600 border">
+-    {name?.charAt(0).toUpperCase() || "?"}
+-  </div>
+-)
+-
+-export default function UsersPage() {
+-  const [users, setUsers] = useState<NguoiDung[]>([])
+-  const [isLoading, setIsLoading] = useState(true)
+-  const [openDialog, setOpenDialog] = useState(false)
+-  const [editUser, setEditUser] = useState<NguoiDung | null>(null)
+-
+-  const [form, setForm] = useState({
+-    hoTen: "",
+-    email: "",
+-    matKhau: "",
+-    vaiTro: "Sinh viên",
+-  })
+-
+-  // State cho tìm kiếm và phân trang
+-  const [search, setSearch] = useState("")
+-  const [page, setPage] = useState(1)
+-  const limit = 5 // Số lượng người dùng mỗi trang
+-
+-  // Hàm fetch dữ liệu người dùng từ API
+-  const fetchUsers = async () => {
+-    setIsLoading(true)
+-    try {
+-      const res = await fetch("/api/protected/admin/users", { credentials: "include" })
+-      if (res.ok) {
+-        const data = await res.json()
+-        setUsers(data.users)
+-      }
+-    } catch (err) {
+-      console.error("Lỗi khi tải danh sách người dùng:", err)
+-    } finally {
+-      setIsLoading(false)
+-    }
+-  }
+-
+-  useEffect(() => {
+-    fetchUsers()
+-  }, [])
+-
+-  // Hàm xử lý lưu (Thêm mới/Cập nhật)
+-  const handleSave = async () => {
+-    const url = "/api/protected/admin/users"
+-    const method = editUser ? "PUT" : "POST"
+-    const body = editUser
+-      ? { userId: editUser.userId, hoTen: form.hoTen, vaiTro: form.vaiTro }
+-      : form
+-
+-    const res = await fetch(url, {
+-      method,
+-      headers: { "Content-Type": "application/json" },
+-      credentials: "include",
+-      body: JSON.stringify(body),
+-    })
+-    if (res.ok) {
+-      setOpenDialog(false)
+-      setEditUser(null)
+-      setForm({ hoTen: "", email: "", matKhau: "", vaiTro: "Sinh viên" })
+-      fetchUsers()
+-    } else {
+-      alert("Lưu thất bại")
+-    }
+-  }
+-
+-  // Hàm xử lý xoá
+-  const handleDelete = async (userId: string) => {
+-    const res = await fetch(`/api/protected/admin/users?userId=${userId}`, {
+-      method: "DELETE",
+-      credentials: "include",
+-    })
+-    if (res.ok) {
+-      fetchUsers()
+-    } else {
+-      alert("Xoá thất bại")
+-    }
+-  }
+-
+-  // Component Badge cho vai trò với màu sắc hiện đại
+-  const getRoleBadge = (role: string) => {
+-    const baseClasses = "font-semibold text-xs px-2.5 py-1 rounded-full border"
+-    switch (role) {
+-      case "Admin":
+-        return <Badge variant="outline" className={`${baseClasses} bg-red-50 text-red-700 border-red-200`}>Admin</Badge>
+-      case "Giáo viên":
+-        return <Badge variant="outline" className={`${baseClasses} bg-blue-50 text-blue-700 border-blue-200`}>Giáo viên</Badge>
+-      case "Sinh viên":
+-        return <Badge variant="outline" className={`${baseClasses} bg-green-50 text-green-700 border-green-200`}>Sinh viên</Badge>
+-      default:
+-        return <Badge variant="secondary" className={baseClasses}>{role}</Badge>
+-    }
+-  }
+-
+-  // Lọc và phân trang
+-  const filteredUsers = users.filter(
+-    (u) =>
+-      u.hoTen.toLowerCase().includes(search.toLowerCase()) ||
+-      u.email.toLowerCase().includes(search.toLowerCase())
+-  )
+-  const totalPages = Math.ceil(filteredUsers.length / limit) || 1
+-  const paginatedUsers = filteredUsers.slice((page - 1) * limit, page * limit)
+-
+-  const goToPage = (newPage: number) => {
+-    if (newPage >= 1 && newPage <= totalPages) {
+-      setPage(newPage)
+-    }
+-  }
+-  
+-  // Màn hình loading
+-  if (isLoading) {
+-    return (
+-      <div className="flex items-center justify-center min-h-[400px]">
+-        <Loader2 className="h-8 w-8 animate-spin text-primary" />
+-        <span className="ml-3 text-gray-600">Đang tải dữ liệu...</span>
+-      </div>
+-    )
+-  }
+-
+-  // Giao diện chính
+-  return (
+-    <div className="bg-gray-50/50 min-h-screen p-4 sm:p-6 lg:p-8">
+-      <div className="max-w-7xl mx-auto">
+-        <header className="mb-8">
+-          <h1 className="text-3xl font-bold tracking-tight text-gray-900">
+-            Quản lý người dùng
+-          </h1>
+-          <p className="mt-1 text-sm text-gray-600">
+-            Thêm mới, chỉnh sửa hoặc xoá thông tin người dùng trong hệ thống.
+-          </p>
+-        </header>
+-
+-        <Card className="shadow-sm">
+-          <CardHeader>
+-            <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
+-              <div className="relative w-full sm:max-w-xs">
+-                <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-gray-400" />
+-                <Input
+-                  placeholder="Tìm theo tên hoặc email..."
+-                  className="pl-9"
+-                  value={search}
+-                  onChange={(e) => {
+-                    setSearch(e.target.value)
+-                    setPage(1)
+-                  }}
+-                />
+-              </div>
+-              <Dialog open={openDialog} onOpenChange={setOpenDialog}>
+-                <DialogTrigger asChild>
+-                  <Button
+-                    className="w-full sm:w-auto"
+-                    onClick={() => {
+-                      setEditUser(null)
+-                      setForm({ hoTen: "", email: "", matKhau: "", vaiTro: "Sinh viên" })
+-                    }}
+-                  >
+-                    <UserPlus className="h-4 w-4 mr-2" /> Thêm người dùng
+-                  </Button>
+-                </DialogTrigger>
+-                <DialogContent>
+-                  <DialogHeader>
+-                    <DialogTitle>{editUser ? "Chỉnh sửa thông tin" : "Thêm người dùng mới"}</DialogTitle>
+-                  </DialogHeader>
+-                  <div className="space-y-4 py-2">
+-                    <div className="space-y-2">
+-                      <Label htmlFor="hoTen">Họ tên</Label>
+-                      <Input id="hoTen" value={form.hoTen} onChange={(e) => setForm({ ...form, hoTen: e.target.value })} />
+-                    </div>
+-                    {!editUser && (
+-                      <>
+-                        <div className="space-y-2">
+-                          <Label htmlFor="email">Email</Label>
+-                          <Input id="email" type="email" value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} />
+-                        </div>
+-                        <div className="space-y-2">
+-                          <Label htmlFor="matKhau">Mật khẩu</Label>
+-                          <Input id="matKhau" type="password" value={form.matKhau} onChange={(e) => setForm({ ...form, matKhau: e.target.value })} />
+-                        </div>
+-                      </>
+-                    )}
+-                    <div className="space-y-2">
+-                      <Label>Vai trò</Label>
+-                      <Select value={form.vaiTro} onValueChange={(val) => setForm({ ...form, vaiTro: val })}>
+-                        <SelectTrigger>
+-                          <SelectValue placeholder="Chọn vai trò" />
+-                        </SelectTrigger>
+-                        <SelectContent>
+-                          <SelectItem value="Sinh viên">Sinh viên</SelectItem>
+-                          <SelectItem value="Giáo viên">Giáo viên</SelectItem>
+-                          <SelectItem value="Admin">Admin</SelectItem>
+-                        </SelectContent>
+-                      </Select>
+-                    </div>
+-                  </div>
+-                  <DialogFooter>
+-                    <Button variant="outline" onClick={() => setOpenDialog(false)}>Huỷ</Button>
+-                    <Button onClick={handleSave}>{editUser ? "Lưu thay đổi" : "Thêm mới"}</Button>
+-                  </DialogFooter>
+-                </DialogContent>
+-              </Dialog>
+-            </div>
+-          </CardHeader>
+-          <CardContent>
+-            <div className="border rounded-lg overflow-x-auto">
+-              <Table>
+-                <TableHeader>
+-                  <TableRow className="bg-gray-50 hover:bg-gray-50">
+-                    <TableHead className="w-[300px]">Người dùng</TableHead>
+-                    <TableHead>Vai trò</TableHead>
+-                    <TableHead className="text-right">Hành động</TableHead>
+-                  </TableRow>
+-                </TableHeader>
+-                <TableBody>
+-                  {paginatedUsers.length > 0 ? paginatedUsers.map((u) => (
+-                    <TableRow key={u.userId} className="hover:bg-gray-50/50">
+-                      <TableCell>
+-                        <div className="flex items-center gap-4">
+-                          <Avatar name={u.hoTen} />
+-                          <div>
+-                            <div className="font-medium text-gray-800">{u.hoTen}</div>
+-                            <div className="text-xs text-gray-500">{u.email}</div>
+-                          </div>
+-                        </div>
+-                      </TableCell>
+-                      <TableCell>{getRoleBadge(u.vaiTro)}</TableCell>
+-                      <TableCell className="text-right">
+-                        <div className="flex justify-end gap-2">
+-                          <Button
+-                            size="sm"
+-                            variant="ghost"
+-                            onClick={() => {
+-                              setEditUser(u)
+-                              setForm({ hoTen: u.hoTen, email: u.email, matKhau: "", vaiTro: u.vaiTro })
+-                              setOpenDialog(true)
+-                            }}
+-                          >
+-                            <Edit className="h-4 w-4" />
+-                          </Button>
+-                          <AlertDialog>
+-                            <AlertDialogTrigger asChild>
+-                              <Button size="sm" variant="ghost" className="text-red-600 hover:bg-red-50 hover:text-red-600">
+-                                <Trash2 className="h-4 w-4" />
+-                              </Button>
+-                            </AlertDialogTrigger>
+-                            <AlertDialogContent>
+-                              <AlertDialogHeader>
+-                                <AlertDialogTitle>Xác nhận xoá</AlertDialogTitle>
+-                                <AlertDialogDescription>
+-                                  Bạn có chắc muốn xoá người dùng <strong>{u.hoTen}</strong>? Hành động này không thể hoàn tác.
+-                                </AlertDialogDescription>
+-                              </AlertDialogHeader>
+-                              <AlertDialogFooter>
+-                                <AlertDialogCancel>Huỷ</AlertDialogCancel>
+-                                <AlertDialogAction className="bg-red-600 hover:bg-red-700" onClick={() => handleDelete(u.userId)}>
+-                                  Xoá
+-                                </AlertDialogAction>
+-                              </AlertDialogFooter>
+-                            </AlertDialogContent>
+-                          </AlertDialog>
+-                        </div>
+-                      </TableCell>
+-                    </TableRow>
+-                  )) : (
+-                    <TableRow>
+-                        <TableCell colSpan={3} className="h-24 text-center">
+-                            Không tìm thấy kết quả.
+-                        </TableCell>
+-                    </TableRow>
+-                  )}
+-                </TableBody>
+-              </Table>
+-            </div>
+-          </CardContent>
+-          <CardFooter className="flex items-center justify-between">
+-            <span className="text-sm text-gray-600">
+-              Hiển thị <strong>{paginatedUsers.length}</strong> trên tổng số <strong>{filteredUsers.length}</strong> người dùng
+-            </span>
+-            <div className="flex gap-2">
+-              <Button size="sm" variant="outline" disabled={page === 1} onClick={() => goToPage(page - 1)}>
+-                <ChevronLeft className="h-4 w-4" />
+-              </Button>
+-              <Button size="sm" variant="outline" disabled={page === totalPages} onClick={() => goToPage(page + 1)}>
+-                <ChevronRight className="h-4 w-4" />
+-              </Button>
+-            </div>
+-          </CardFooter>
+-        </Card>
+-      </div>
+-    </div>
+-  )
+-}

@@ -1,0 +1,670 @@
+{
+  "timestamp": "2025-11-10T17:51:40.440Z",
+  "version": "1.0",
+  "data": {
+    "users": [
+      {
+        "_id": "68b04af91078e126c91e63ff",
+        "userId": "U1756383993400",
+        "hoTen": "Nguyễn Hữu Hoàng ",
+        "email": "hoang@gmail.com",
+        "matKhau": "$2b$10$PcM477MiO6bNlBnfaGSjHe9T/j6VRhYThRPfsdfyQW5epy5wJ7mBi",
+        "vaiTro": "Admin",
+        "anhDaiDien": "",
+        "lopIds": [],
+        "ngayTao": "2025-08-28T12:26:33.400Z"
+      },
+      {
+        "_id": "68b0761a4d3dc1b452d3e30b",
+        "userId": "U1756395034199",
+        "hoTen": "Trần Phương Thảo ",
+        "email": "thao@gmail.com",
+        "matKhau": "$2b$10$lC1o.63.207LdOSu7S8nouU2xWw6Rec6rDOxWvM/lxuAlQSVABjKO",
+        "vaiTro": "Giáo viên",
+        "anhDaiDien": "",
+        "lopIds": [],
+        "ngayTao": "2025-08-28T15:30:34.200Z"
+      },
+      {
+        "_id": "68b5ae57f48fc8d2a189f0d5",
+        "userId": "U1756737111160",
+        "hoTen": "Nguyễn Quốc Tú",
+        "email": "tun22162@gmail.com",
+        "matKhau": "$2b$10$uN9kmB03896lEuQfG/R.F.2oe4.fcPEpVrjiCvJOxBu8F4/67c8O.",
+        "vaiTro": "Sinh viên",
+        "anhDaiDien": "",
+        "lopIds": [
+          "L003"
+        ],
+        "ngayTao": "2025-09-01T14:31:51.160Z"
+      },
+      {
+        "_id": "68bdbed63c8687d9c2142b8c",
+        "userId": "U1757265622613",
+        "hoTen": "Nguyễn Quốc Tú",
+        "email": "tun221620@gmail.com",
+        "matKhau": "$2b$10$84b5uuum/xQVuc/CIqn6JeIpXpViqcuVvfki0hfwS0OYppIVR8Bpm",
+        "vaiTro": "Giáo viên",
+        "anhDaiDien": "",
+        "lopIds": [],
+        "ngayTao": "2025-09-07T17:20:22.613Z"
+      },
+      {
+        "_id": "68c6c31ad683373223721492",
+        "userId": "U1757856538359",
+        "hoTen": "Nguyễn Thanh Ly Ly",
+        "email": "nguyenthanhlyly23@gmail.com",
+        "matKhau": "$2b$10$k.kz1G6O4bgDI75ov/nqU.mZmFB07YGTXqmNf4UQCfSzi.1KaaKcW",
+        "vaiTro": "Sinh viên",
+        "anhDaiDien": "",
+        "lopIds": [
+          "L002"
+        ],
+        "ngayTao": "2025-09-14T13:28:58.359Z"
+      },
+      {
+        "_id": "68c6c3dcd683373223721493",
+        "userId": "U1757856732601",
+        "hoTen": "Ly Ly",
+        "email": "ntll0312@gmail.com",
+        "matKhau": "$2b$10$l8HOlYNWiluKlqx2nnbJzeb7vTrIqgnhlJzrH4b938HLqbIlzKXg6",
+        "vaiTro": "Giáo viên",
+        "anhDaiDien": "",
+        "lopIds": [],
+        "ngayTao": "2025-09-14T13:32:12.601Z"
+      },
+      {
+        "_id": "68cf771dd7ce7f1c83c176da",
+        "userId": "U1758426909894",
+        "hoTen": "Nguyễn Quốc Anh",
+        "email": "anh22162@gmail.com",
+        "matKhau": "$2b$10$PE/upIs22dCXALNxc8lrheXwAfdf.lvSw3/Boo9qwvyWN/61Vmw1i",
+        "vaiTro": "Admin",
+        "anhDaiDien": "",
+        "lopIds": [],
+        "ngayTao": "2025-09-21T03:55:09.894Z"
+      },
+      {
+        "_id": "68cf7a53d7ce7f1c83c176db",
+        "userId": "U1758427731341",
+        "hoTen": "Nguyễn Anh Tuấn",
+        "email": "tuan22162@gmail.com",
+        "matKhau": "$2b$10$zq6nN6ZO/jHxGYY0YM4k5.t5feU5qkY/tvkwJgkbQpAmwvQ3OVbUu",
+        "vaiTro": "Giáo viên",
+        "anhDaiDien": "",
+        "lopIds": [
+          "L003"
+        ],
+        "ngayTao": "2025-09-21T04:08:51.341Z"
+      },
+      {
+        "_id": "6910e0478058f7e1f65d4a51",
+        "userId": "U1762713671254",
+        "hoTen": "Nguyễn Thụy Thanh Kim Ngọc Huệ",
+        "email": "hue@gmail.com",
+        "matKhau": "$2b$10$V187qK6rbWz/Kp5NgNQmh.SDyv2kS1jaj7NqWeR8xNfymn4W1I3NC",
+        "vaiTro": "Giáo viên",
+        "anhDaiDien": "",
+        "lopIds": [
+          "L003"
+        ],
+        "ngayTao": "2025-11-09T18:41:11.254Z"
+      },
+      {
+        "_id": "6910e13d8058f7e1f65d4a56",
+        "userId": "U1762713917375",
+        "hoTen": "Nguyễn Huy",
+        "email": "huy@gmail.com",
+        "matKhau": "$2b$10$vFUq9gCLt4c0I43agbKttObNKXGLPo6N4vzSjmIXDX4cCTiSEu3fy",
+        "vaiTro": "Sinh viên",
+        "anhDaiDien": "",
+        "lopIds": [
+          "L003"
+        ],
+        "ngayTao": "2025-11-09T18:45:17.375Z"
+      },
+      {
+        "_id": "6910f282be63aa964419e23c",
+        "userId": "U1762718338499",
+        "hoTen": "Nguyễn Thị Kiều Vân",
+        "email": "huy1@gmail.com",
+        "matKhau": "$2b$10$kkHhyvbvTSoyUUDWWDVEaOnEkM5WMGvDYGrx9.JxFlH4JopShay6y",
+        "vaiTro": "Sinh viên",
+        "anhDaiDien": "",
+        "lopIds": [
+          "L003"
+        ],
+        "ngayTao": "2025-11-09T19:58:58.500Z"
+      },
+      {
+        "_id": "6910f2cfbe63aa964419e23d",
+        "userId": "U1762718415444",
+        "hoTen": "Trần Văn ",
+        "email": "huy2@gmail.com",
+        "matKhau": "$2b$10$01GbteMpTItyZ759VyM7H.Wo8pfI/t6FkLy/MFHxq4Rl0SwNgIGRu",
+        "vaiTro": "Sinh viên",
+        "anhDaiDien": "",
+        "lopIds": [
+          "L003"
+        ],
+        "ngayTao": "2025-11-09T20:00:15.444Z"
+      },
+      {
+        "_id": "6910f39df53260aecc977d6f",
+        "userId": "U1762718621959",
+        "hoTen": "Trần Văn Mi",
+        "email": "huy3@gmail.com",
+        "matKhau": "$2b$10$0QcVGfnDwOwdHVqLeSVy4uyiwaFXZbxPtuRKGA87fxrlrDOhYPcMe",
+        "vaiTro": "Sinh viên",
+        "anhDaiDien": "",
+        "lopIds": [
+          "L003"
+        ],
+        "ngayTao": "2025-11-09T20:03:41.959Z"
+      },
+      {
+        "_id": "6910f3fdf53260aecc977d71",
+        "userId": "U1762718717380",
+        "hoTen": "Trần Văn Min",
+        "email": "huy4@gmail.com",
+        "matKhau": "$2b$10$HA0Vrkwc8.OgEtNMXIWe0OB/bzrfGT24n8xaCw.huFlwUpahVd0Da",
+        "vaiTro": "Sinh viên",
+        "anhDaiDien": "",
+        "lopIds": [
+          "L003"
+        ],
+        "ngayTao": "2025-11-09T20:05:17.381Z"
+      }
+    ],
+    "classes": [
+      {
+        "_id": "6910d26acfb3de0e1c9027ab",
+        "lopId": "L002",
+        "tenLop": "NoSQL",
+        "moTa": "",
+        "maLop": "NoSQL131",
+        "giaoVien": {
+          "userId": "U1757856732601",
+          "hoTen": "Ly Ly"
+        },
+        "sinhVienIds": [
+          "U1757856538359"
+        ],
+        "ngayTao": "2025-11-09T17:42:02.289Z"
+      },
+      {
+        "_id": "6910dda0720e04a15821b44a",
+        "lopId": "L002",
+        "tenLop": "Lập Trình Web ",
+        "moTa": "Tham gia lớp học đầy đủ ",
+        "maLop": "web123",
+        "giaoVien": {
+          "userId": "U1756367875865",
+          "hoTen": "Nguyễn Huệ"
+        },
+        "sinhVienIds": [],
+        "ngayTao": "2025-11-09T18:29:52.933Z"
+      },
+      {
+        "_id": "6910e07b8058f7e1f65d4a52",
+        "lopId": "L003",
+        "tenLop": "Lập trình Web ",
+        "moTa": "Tham gia lớp học đầy đủ \n",
+        "maLop": "web812",
+        "giaoVien": {
+          "userId": "U1762713671254",
+          "hoTen": "Nguyễn Thụy Thanh Kim Ngọc Huệ"
+        },
+        "sinhVienIds": [
+          "U1762713917375",
+          "U1762718338499",
+          "U1762718415444",
+          "U1762718621959",
+          "U1762718717380"
+        ],
+        "ngayTao": "2025-11-09T18:42:03.354Z"
+      }
+    ],
+    "documents": [
+      {
+        "_id": "6910d2c4cfb3de0e1c9027ad",
+        "taiLieuId": "T002",
+        "tieuDe": "BT buổi 1",
+        "moTa": "",
+        "duongDan": "/uploads/wpb8bwz0yi35et49ktzvrqhfa.pdf",
+        "loaiFile": "pdf",
+        "lopId": "L002",
+        "chuongMuc": "",
+        "nguoiUpload": {
+          "userId": "U1757856732601",
+          "hoTen": "Ly Ly",
+          "vaiTro": "Giáo viên"
+        },
+        "the": [],
+        "ngayUpload": "2025-11-09T17:43:32.974Z"
+      },
+      {
+        "_id": "6910e0e28058f7e1f65d4a54",
+        "taiLieuId": "T002",
+        "tieuDe": "Tại Liệu Chương 1: Tổng Quan Chương Trình ",
+        "moTa": "Làm Quen Môn Học ",
+        "duongDan": "/uploads/lnm4jn4whwceqmul3x3symo7u.pdf",
+        "loaiFile": "pdf",
+        "lopId": "L003",
+        "chuongMuc": "",
+        "nguoiUpload": {
+          "userId": "U1762713671254",
+          "hoTen": "Nguyễn Thụy Thanh Kim Ngọc Huệ",
+          "vaiTro": "Giáo viên"
+        },
+        "the": [
+          "HTML",
+          "CSS",
+          "JAVA"
+        ],
+        "ngayUpload": "2025-11-09T18:43:46.225Z"
+      }
+    ],
+    "assignments": [
+      {
+        "_id": "6910d328cfb3de0e1c9027ae",
+        "baiTapId": "BT004",
+        "tieuDe": "BT buổi 1",
+        "noiDung": "2.1, 2.2",
+        "lopId": "L002",
+        "giaoVien": {
+          "userId": "U1757856732601",
+          "hoTen": "Ly Ly"
+        },
+        "hanNop": "2025-11-10T05:46:00.000Z",
+        "tepDinhKem": [],
+        "ngayTao": "2025-11-09T17:45:12.818Z"
+      },
+      {
+        "_id": "6910e1208058f7e1f65d4a55",
+        "baiTapId": "BT002",
+        "tieuDe": "Bài Tập Chương 1",
+        "noiDung": "Làm bài tập SGK",
+        "lopId": "L003",
+        "giaoVien": {
+          "userId": "U1762713671254",
+          "hoTen": "Nguyễn Thụy Thanh Kim Ngọc Huệ"
+        },
+        "hanNop": "2025-11-11T11:44:00.000Z",
+        "tepDinhKem": [
+          "/uploads/gab45e0dqck1i6bh1728nfbxe.pdf"
+        ],
+        "ngayTao": "2025-11-09T18:44:48.962Z"
+      },
+      {
+        "_id": "6910eec6cfb3de0e1c9027b1",
+        "baiTapId": "BT003",
+        "tieuDe": "BT buổi 2",
+        "noiDung": "2.5, 2.6",
+        "lopId": "L002",
+        "giaoVien": {
+          "userId": "U1757856732601",
+          "hoTen": "Ly Ly"
+        },
+        "hanNop": "2025-11-15T18:00:00.000Z",
+        "tepDinhKem": [],
+        "ngayTao": "2025-11-09T19:43:02.020Z"
+      }
+    ],
+    "submissions": [
+      {
+        "_id": "6910e16d8058f7e1f65d4a57",
+        "nopBaiId": "NB001",
+        "baiTapId": "BT002",
+        "sinhVien": {
+          "userId": "U1762713917375",
+          "hoTen": "Nguyễn Huy"
+        },
+        "duongDanBaiNop": "/uploads/ol5mwubbl68twn1ago6flhndx.pdf",
+        "ngayNop": "2025-11-09T18:46:05.662Z",
+        "trangThai": "Đã chấm",
+        "diem": 10,
+        "nhanXet": "Giỏi"
+      },
+      {
+        "_id": "6910f35af53260aecc977d6e",
+        "nopBaiId": "NB002",
+        "baiTapId": "BT002",
+        "sinhVien": {
+          "userId": "U1762718415444",
+          "hoTen": "Trần Văn "
+        },
+        "duongDanBaiNop": "/uploads/r0btjqwgoquetqa1sb2a814wr.pdf",
+        "ngayNop": "2025-11-09T20:02:34.681Z",
+        "trangThai": "Đã chấm",
+        "diem": 9,
+        "nhanXet": ""
+      },
+      {
+        "_id": "6910f3c5f53260aecc977d70",
+        "nopBaiId": "NB003",
+        "baiTapId": "BT002",
+        "sinhVien": {
+          "userId": "U1762718621959",
+          "hoTen": "Trần Văn Mi"
+        },
+        "duongDanBaiNop": "/uploads/x52xtfz3wd0g0cot8fds4ktns.pdf",
+        "ngayNop": "2025-11-09T20:04:21.365Z",
+        "trangThai": "Đã chấm",
+        "diem": 8,
+        "nhanXet": ""
+      },
+      {
+        "_id": "6910f427f53260aecc977d72",
+        "nopBaiId": "NB004",
+        "baiTapId": "BT002",
+        "sinhVien": {
+          "userId": "U1762718717380",
+          "hoTen": "Trần Văn Min"
+        },
+        "duongDanBaiNop": "/uploads/spkq0rkddlb800teg22poswpe.pdf",
+        "ngayNop": "2025-11-09T20:05:59.169Z",
+        "trangThai": "Đã chấm",
+        "diem": 7,
+        "nhanXet": ""
+      },
+      {
+        "_id": "6910f479f53260aecc977d73",
+        "nopBaiId": "NB005",
+        "baiTapId": "BT002",
+        "sinhVien": {
+          "userId": "U1762718338499",
+          "hoTen": "Nguyễn Thị Kiều Vân"
+        },
+        "duongDanBaiNop": "/uploads/m495v86ftk54892ttnu4lb84l.pdf",
+        "ngayNop": "2025-11-09T20:07:21.316Z",
+        "trangThai": "Đã chấm",
+        "diem": 6,
+        "nhanXet": ""
+      }
+    ],
+    "notifications": [
+      {
+        "_id": "6910e07b8058f7e1f65d4a53",
+        "nguoiNhan": {
+          "userId": "U1762713671254"
+        },
+        "tieuDe": "Lớp học mới được tạo",
+        "noiDung": "Bạn vừa tạo lớp \"Lập trình Web \" với mã lớp web812.",
+        "loai": "THONG_BAO_CHUNG",
+        "lienQuan": {
+          "lopId": "L003"
+        },
+        "ngayGui": "2025-11-09T18:42:03.609Z",
+        "daDoc": false
+      },
+      {
+        "_id": "6910e1b98058f7e1f65d4a58",
+        "nguoiNhan": {
+          "userId": "U1762713917375"
+        },
+        "tieuDe": "Điểm mới",
+        "noiDung": "Bạn đã được chấm bài \"Bài Tập Chương 1\" với số điểm 10.",
+        "loai": "DIEM_MOI",
+        "lienQuan": {
+          "baiTapId": "BT002",
+          "nopBaiId": "NB001"
+        },
+        "ngayGui": "2025-11-09T18:47:21.941Z",
+        "daDoc": false
+      },
+      {
+        "_id": "6910e1b98058f7e1f65d4a59",
+        "nguoiNhan": {
+          "userId": "U1762713917375"
+        },
+        "tieuDe": "Điểm mới",
+        "noiDung": "Bạn đã được chấm bài \"Bài Tập Chương 1\" với số điểm 10.",
+        "loai": "DIEM_MOI",
+        "lienQuan": {
+          "baiTapId": "BT002",
+          "nopBaiId": "NB001"
+        },
+        "ngayGui": "2025-11-09T18:47:21.943Z",
+        "daDoc": false
+      },
+      {
+        "_id": "6910e1ba8058f7e1f65d4a5a",
+        "nguoiNhan": {
+          "userId": "U1762713917375"
+        },
+        "tieuDe": "Điểm mới",
+        "noiDung": "Bạn đã được chấm bài \"Bài Tập Chương 1\" với số điểm 10.",
+        "loai": "DIEM_MOI",
+        "lienQuan": {
+          "baiTapId": "BT002",
+          "nopBaiId": "NB001"
+        },
+        "ngayGui": "2025-11-09T18:47:22.080Z",
+        "daDoc": false
+      },
+      {
+        "_id": "6910ea804bc3ebef804c0aff",
+        "nguoiNhan": {
+          "userId": "U1762713671254"
+        },
+        "tieuDe": "Lớp học mới được tạo",
+        "noiDung": "Bạn vừa tạo lớp \"NO-SQL\" với mã lớp web8120.",
+        "loai": "THONG_BAO_CHUNG",
+        "lienQuan": {
+          "lopId": "L004"
+        },
+        "ngayGui": "2025-11-09T19:24:48.908Z",
+        "daDoc": false
+      },
+      {
+        "_id": "6910f4a2f53260aecc977d74",
+        "nguoiNhan": {
+          "userId": "U1762718415444"
+        },
+        "tieuDe": "Điểm mới",
+        "noiDung": "Bạn đã được chấm bài \"Bài Tập Chương 1\" với số điểm 9.",
+        "loai": "DIEM_MOI",
+        "lienQuan": {
+          "baiTapId": "BT002",
+          "nopBaiId": "NB002"
+        },
+        "ngayGui": "2025-11-09T20:08:02.605Z",
+        "daDoc": false
+      },
+      {
+        "_id": "6910f4a2f53260aecc977d75",
+        "nguoiNhan": {
+          "userId": "U1762718415444"
+        },
+        "tieuDe": "Điểm mới",
+        "noiDung": "Bạn đã được chấm bài \"Bài Tập Chương 1\" với số điểm 9.",
+        "loai": "DIEM_MOI",
+        "lienQuan": {
+          "baiTapId": "BT002",
+          "nopBaiId": "NB002"
+        },
+        "ngayGui": "2025-11-09T20:08:02.626Z",
+        "daDoc": false
+      },
+      {
+        "_id": "6910f4a6f53260aecc977d76",
+        "nguoiNhan": {
+          "userId": "U1762718621959"
+        },
+        "tieuDe": "Điểm mới",
+        "noiDung": "Bạn đã được chấm bài \"Bài Tập Chương 1\" với số điểm 8.",
+        "loai": "DIEM_MOI",
+        "lienQuan": {
+          "baiTapId": "BT002",
+          "nopBaiId": "NB003"
+        },
+        "ngayGui": "2025-11-09T20:08:06.991Z",
+        "daDoc": false
+      },
+      {
+        "_id": "6910f4a7f53260aecc977d77",
+        "nguoiNhan": {
+          "userId": "U1762718621959"
+        },
+        "tieuDe": "Điểm mới",
+        "noiDung": "Bạn đã được chấm bài \"Bài Tập Chương 1\" với số điểm 8.",
+        "loai": "DIEM_MOI",
+        "lienQuan": {
+          "baiTapId": "BT002",
+          "nopBaiId": "NB003"
+        },
+        "ngayGui": "2025-11-09T20:08:07.122Z",
+        "daDoc": false
+      },
+      {
+        "_id": "6910f4aaf53260aecc977d78",
+        "nguoiNhan": {
+          "userId": "U1762718717380"
+        },
+        "tieuDe": "Điểm mới",
+        "noiDung": "Bạn đã được chấm bài \"Bài Tập Chương 1\" với số điểm 7.",
+        "loai": "DIEM_MOI",
+        "lienQuan": {
+          "baiTapId": "BT002",
+          "nopBaiId": "NB004"
+        },
+        "ngayGui": "2025-11-09T20:08:10.826Z",
+        "daDoc": false
+      },
+      {
+        "_id": "6910f4aff53260aecc977d79",
+        "nguoiNhan": {
+          "userId": "U1762718338499"
+        },
+        "tieuDe": "Điểm mới",
+        "noiDung": "Bạn đã được chấm bài \"Bài Tập Chương 1\" với số điểm 6.",
+        "loai": "DIEM_MOI",
+        "lienQuan": {
+          "baiTapId": "BT002",
+          "nopBaiId": "NB005"
+        },
+        "ngayGui": "2025-11-09T20:08:15.035Z",
+        "daDoc": false
+      },
+      {
+        "_id": "69117ca9d6852cb8747cb707",
+        "nguoiNhan": {
+          "userId": "U1762713671254"
+        },
+        "tieuDe": "Lớp học mới được tạo",
+        "noiDung": "Bạn vừa tạo lớp \"NO-SQL\" với mã lớp web0812.",
+        "loai": "THONG_BAO_CHUNG",
+        "lienQuan": {
+          "lopId": "L004"
+        },
+        "ngayGui": "2025-11-10T05:48:25.091Z",
+        "daDoc": false
+      },
+      {
+        "_id": "691186a889c4c38e623bfe5f",
+        "nguoiNhan": {
+          "userId": "U1762713917375"
+        },
+        "tieuDe": "Tài liệu mới",
+        "noiDung": "Giáo viên Nguyễn Thụy Thanh Kim Ngọc Huệ vừa đăng tài liệu \"Tài liệu Chương 2: Khái Niệm Cơ Bản Về HTML, CSS\" trong lớp Lập trình Web ",
+        "loai": "TAI_LIEU_MOI",
+        "lienQuan": {
+          "lopId": "L003",
+          "taiLieuId": "T003"
+        },
+        "ngayGui": "2025-11-10T06:31:04.591Z",
+        "daDoc": false
+      },
+      {
+        "_id": "691186a889c4c38e623bfe60",
+        "nguoiNhan": {
+          "userId": "U1762718338499"
+        },
+        "tieuDe": "Tài liệu mới",
+        "noiDung": "Giáo viên Nguyễn Thụy Thanh Kim Ngọc Huệ vừa đăng tài liệu \"Tài liệu Chương 2: Khái Niệm Cơ Bản Về HTML, CSS\" trong lớp Lập trình Web ",
+        "loai": "TAI_LIEU_MOI",
+        "lienQuan": {
+          "lopId": "L003",
+          "taiLieuId": "T003"
+        },
+        "ngayGui": "2025-11-10T06:31:04.591Z",
+        "daDoc": false
+      },
+      {
+        "_id": "691186a889c4c38e623bfe61",
+        "nguoiNhan": {
+          "userId": "U1762718415444"
+        },
+        "tieuDe": "Tài liệu mới",
+        "noiDung": "Giáo viên Nguyễn Thụy Thanh Kim Ngọc Huệ vừa đăng tài liệu \"Tài liệu Chương 2: Khái Niệm Cơ Bản Về HTML, CSS\" trong lớp Lập trình Web ",
+        "loai": "TAI_LIEU_MOI",
+        "lienQuan": {
+          "lopId": "L003",
+          "taiLieuId": "T003"
+        },
+        "ngayGui": "2025-11-10T06:31:04.591Z",
+        "daDoc": false
+      },
+      {
+        "_id": "691186a889c4c38e623bfe62",
+        "nguoiNhan": {
+          "userId": "U1762718621959"
+        },
+        "tieuDe": "Tài liệu mới",
+        "noiDung": "Giáo viên Nguyễn Thụy Thanh Kim Ngọc Huệ vừa đăng tài liệu \"Tài liệu Chương 2: Khái Niệm Cơ Bản Về HTML, CSS\" trong lớp Lập trình Web ",
+        "loai": "TAI_LIEU_MOI",
+        "lienQuan": {
+          "lopId": "L003",
+          "taiLieuId": "T003"
+        },
+        "ngayGui": "2025-11-10T06:31:04.591Z",
+        "daDoc": false
+      },
+      {
+        "_id": "691186a889c4c38e623bfe63",
+        "nguoiNhan": {
+          "userId": "U1762718717380"
+        },
+        "tieuDe": "Tài liệu mới",
+        "noiDung": "Giáo viên Nguyễn Thụy Thanh Kim Ngọc Huệ vừa đăng tài liệu \"Tài liệu Chương 2: Khái Niệm Cơ Bản Về HTML, CSS\" trong lớp Lập trình Web ",
+        "loai": "TAI_LIEU_MOI",
+        "lienQuan": {
+          "lopId": "L003",
+          "taiLieuId": "T003"
+        },
+        "ngayGui": "2025-11-10T06:31:04.591Z",
+        "daDoc": false
+      }
+    ],
+    "comments": [],
+    "ratings": [
+      {
+        "_id": "690d88722d934aa77af27735",
+        "danhGiaId": "DG1762494578593",
+        "doiTuong": "TaiLieu",
+        "doiTuongId": "690d87f82d934aa77af27734",
+        "soSao": 5,
+        "nhanXet": "HAY",
+        "ngayDanhGia": "2025-11-07T05:49:38.593Z",
+        "nguoiDanhGia": {
+          "userId": "U1756363593412",
+          "hoTen": "Nguyễn Hoàng Nhật Huy"
+        }
+      },
+      {
+        "_id": "6910daa2cfb3de0e1c9027af",
+        "danhGiaId": "DG1762712226138",
+        "doiTuong": "TaiLieu",
+        "doiTuongId": "6910d2c4cfb3de0e1c9027ad",
+        "soSao": 4,
+        "nhanXet": "Tài liệu bổ ích quá cô ơi <3",
+        "ngayDanhGia": "2025-11-09T18:17:06.138Z",
+        "nguoiDanhGia": {
+          "userId": "U1757856538359",
+          "hoTen": "Nguyễn Thanh Ly Ly"
+        }
+      }
+    ]
+  }
+}
